@@ -1175,5 +1175,11 @@ files:
   fetched_on: '2026-11-13T13:12:09.465978-05:00'
   filename: nhsn_2026-11-13.csv
   release: consol
-last_updated: '2026-11-13T13:12:09.465978-05:00'
+- comments: ''
+  data_updated_at: 2026-11-18T16:29:18+0000
+  fetch_trigger: manual
+  fetched_on: '2026-11-18T17:18:31.470894-05:00'
+  filename: nhsn_2026-11-18.csv
+  release: prelim
+last_updated: '2026-11-18T17:18:31.470894-05:00'
 license: Public Domain U.S. Government

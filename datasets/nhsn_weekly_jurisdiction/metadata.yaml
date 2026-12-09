@@ -1211,5 +1211,11 @@ files:
   fetched_on: '2026-12-07T08:29:06.368665-05:00'
   filename: nhsn_2026-12-04.csv
   release: consol
-last_updated: '2026-12-07T08:29:06.368665-05:00'
+- comments: ''
+  data_updated_at: 2026-12-09T16:00:44+0000
+  fetch_trigger: manual
+  fetched_on: '2026-12-09T13:58:12.167029-05:00'
+  filename: nhsn_2026-12-09.csv
+  release: prelim
+last_updated: '2026-12-09T13:58:12.167029-05:00'
 license: Public Domain U.S. Government
